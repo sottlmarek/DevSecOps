@@ -382,6 +382,7 @@ Network Intrusion Prevention (NIP) is a security mechanism used to detect and pr
 | Name | URL | Description | Meta |
 | :---------- | :---------- | :---------- | :----------: |
 | **CrowdSec** | [https://github.com/crowdsecurity/crowdsec)](https://github.com/crowdsecurity/crowdsec)  |  Crowdsec is an open-source, lightweight software, detecting peers with aggressive behaviours to prevent them from accessing your systems. |![CrowdSec](https://img.shields.io/github/stars/crowdsecurity/crowdsec) |
+| **Krawl** | [https://github.com/BlessedRebuS/Krawl](https://github.com/BlessedRebuS/Krawl) | Krawl is an open-source web honeypot that detects attackers and crawlers and ships plugins to ban them with fail2ban, CrowdSec, iptables or nftables. |![Krawl](https://img.shields.io/github/stars/BlessedRebuS/Krawl) |
 
 ## Orchestration 
 
