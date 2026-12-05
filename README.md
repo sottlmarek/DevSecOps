@@ -162,6 +162,7 @@ Supply chain is often the target of attacks. Which libraries you use can have a 
 | **kritis** | [https://github.com/grafeas/kritis](https://github.com/grafeas/kritis) | Solution for securing your software supply chain for Kubernetes apps |![Kritis](https://img.shields.io/github/stars/grafeas/kritis?style=for-the-badge)|
 | **ratify** | [https://github.com/deislabs/ratify](https://github.com/deislabs/ratify) | Artifact Ratification Framework |![ratify](https://img.shields.io/github/stars/deislabs/ratify?style=for-the-badge)|
 | **chain-bench** | [https://github.com/aquasecurity/chain-bench](https://github.com/aquasecurity/chain-bench) | Supply Chain Audit Tool |![chain-bench](https://img.shields.io/github/stars/aquasecurity/chain-bench?style=for-the-badge)| 
+| **Osty** | [https://github.com/osty-dev/osty](https://github.com/osty-dev/osty) | Pre-install supply-chain firewall CLI and GitHub Action (`osty-dev/osty-action`) that gates lockfiles and AI artifacts against Ed25519-signed behavioral verdicts offline, plus an open 15-scenario adversarial benchmark and TLA+ proof suite |![Osty](https://img.shields.io/github/stars/osty-dev/osty?style=for-the-badge)|
 
 
 ## SAST
