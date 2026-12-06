@@ -162,6 +162,7 @@ Supply chain is often the target of attacks. Which libraries you use can have a 
 | **kritis** | [https://github.com/grafeas/kritis](https://github.com/grafeas/kritis) | Solution for securing your software supply chain for Kubernetes apps |![Kritis](https://img.shields.io/github/stars/grafeas/kritis?style=for-the-badge)|
 | **ratify** | [https://github.com/deislabs/ratify](https://github.com/deislabs/ratify) | Artifact Ratification Framework |![ratify](https://img.shields.io/github/stars/deislabs/ratify?style=for-the-badge)|
 | **chain-bench** | [https://github.com/aquasecurity/chain-bench](https://github.com/aquasecurity/chain-bench) | Supply Chain Audit Tool |![chain-bench](https://img.shields.io/github/stars/aquasecurity/chain-bench?style=for-the-badge)| 
+| OSV Supply Chain Vulnerabilities MCP | [https://www.mcpstamp.com/free-servers/osv-supply-chain-vulnerabilities-mcp/](https://www.mcpstamp.com/free-servers/osv-supply-chain-vulnerabilities-mcp/) | Free MCP server for querying OSV supply chain advisories across npm, PyPI, Go, Maven, and Cargo with no API key | MCP |
 
 
 ## SAST
