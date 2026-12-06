@@ -273,6 +273,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **CloudCustodian** | [https://github.com/cloud-custodian/cloud-custodian/](https://github.com/cloud-custodian/cloud-custodian/) | Multicloud security analysis framework |![CloudCustodian](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=for-the-badge) | 
 | **CloudGraph** | [https://github.com/cloudgraphdev/cli](https://github.com/cloudgraphdev/cli) | GraphQL API + Security for AWS, Azure, GCP, and K8s |![CloudGraph](https://img.shields.io/github/stars/cloudgraphdev/cli?style=for-the-badge) |
 | **Steampipe** | [https://github.com/turbot/steampipe](https://github.com/turbot/steampipe) | Instantly query your cloud, code, logs & more with SQL. Build on thousands of open-source benchmarks & dashboards for security & insights. | [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe)](https://github.com/turbot/steampipe/stargazers) |
+| **PolicyCortex** | [https://github.com/PolicyCortex/policycortex-mcp](https://github.com/PolicyCortex/policycortex-mcp) | Multi-cloud governance, Continuous ATO, GRC, FinOps, and open-source read-only MCP server for POA&M review and SHA3-256 evidence verification (NIST 800-53, CMMC, OSCAL 1.1.2) | ![PolicyCortex](https://img.shields.io/github/stars/PolicyCortex/policycortex-mcp?style=for-the-badge) |
 
 ## AWS 
 
