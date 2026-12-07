@@ -402,6 +402,7 @@ Tools leveraging AI, LLMs, or agentic workflows for security research, analysis,
 | :---------- | :---------- | :---------- | :----------: |
 | **KubeStellar Console** | [https://github.com/kubestellar/console](https://github.com/kubestellar/console) | Open source AI-powered multi-cluster Kubernetes dashboard with Falco, OPA/Gatekeeper, and Kyverno compliance dashboards for security observability across hybrid edge and cloud. CNCF Sandbox project. |![KubeStellar Console](https://img.shields.io/github/stars/kubestellar/console?style=for-the-badge) |
 | **Cynative** | [https://github.com/cynative/cynative](https://github.com/cynative/cynative) | Agentic security CLI that runs code in a built-in sandbox to research cloud, code and runtime. Read-only enforced by default | ![cynative](https://img.shields.io/github/stars/cynative/cynative?style=for-the-badge) |
+| **shipvet** | [https://github.com/bradley0710/shipvet](https://github.com/bradley0710/shipvet) | Zero-dependency local-first pre-flight security CLI, GitHub Action, and 10-tool read-only MCP server for AI-assisted repos: catches 7-ecosystem slopsquatting, BiDi/zero-width prompt injection, MCP config risks, hardcoded secrets, IaC flaws, GPL/AGPL copyleft risks, and AI context token bloat. | ![shipvet](https://img.shields.io/github/stars/bradley0710/shipvet?style=for-the-badge) |
 
 # Methodologies, whitepapers and architecture
 
