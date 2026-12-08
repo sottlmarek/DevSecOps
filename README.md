@@ -162,6 +162,7 @@ Supply chain is often the target of attacks. Which libraries you use can have a 
 | **kritis** | [https://github.com/grafeas/kritis](https://github.com/grafeas/kritis) | Solution for securing your software supply chain for Kubernetes apps |![Kritis](https://img.shields.io/github/stars/grafeas/kritis?style=for-the-badge)|
 | **ratify** | [https://github.com/deislabs/ratify](https://github.com/deislabs/ratify) | Artifact Ratification Framework |![ratify](https://img.shields.io/github/stars/deislabs/ratify?style=for-the-badge)|
 | **chain-bench** | [https://github.com/aquasecurity/chain-bench](https://github.com/aquasecurity/chain-bench) | Supply Chain Audit Tool |![chain-bench](https://img.shields.io/github/stars/aquasecurity/chain-bench?style=for-the-badge)| 
+| **RunnerProof** | [https://github.com/oriancy/runnerproof](https://github.com/oriancy/runnerproof) | Local zero-upload GitHub Actions supply-chain linter and SHA auto-pinner (32 rules, CVE-2025-30066 IOCs, SARIF 2.1.0). |![RunnerProof](https://img.shields.io/github/stars/oriancy/runnerproof?style=for-the-badge)|
 
 
 ## SAST
@@ -375,6 +376,7 @@ Scanning your infrastructure when it is only code helps shift-left the security.
 | **Terraform Compliance for GCP** | [https://github.com/turbot/steampipe-mod-terraform-gcp-compliance](https://github.com/turbot/steampipe-mod-terraform-gcp-compliance) | Check compliance of Terraform configurations to GCP security best practices. | [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe-mod-terraform-gcp-compliance)](https://github.com/turbot/steampipe-mod-terraform-gcp-compliance/stargazers) |
 | **Terraform Compliance for OCI** | [https://github.com/turbot/steampipe-mod-terraform-oci-compliance](https://github.com/turbot/steampipe-mod-terraform-oci-compliance) | Check compliance of Terraform configurations to OCI security best practices. | [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe-mod-terraform-oci-compliance)](https://github.com/turbot/steampipe-mod-terraform-oci-compliance/stargazers) |
 | **Ansible Security Scanner** | [https://github.com/cpeoples/ansible-security-scanner](https://github.com/cpeoples/ansible-security-scanner) | Static security scanner for Ansible playbooks, roles, and collections; outputs SARIF, CycloneDX SBOM, and GitLab SAST. |![Ansible Security Scanner](https://img.shields.io/github/stars/cpeoples/ansible-security-scanner?style=for-the-badge) |
+| **LeastProof** | [https://github.com/oriancy/leastproof](https://github.com/oriancy/leastproof) | Zero-credential local AWS IAM and Terraform HCL security auditor (36 static rules, CIS AWS v5.0, SARIF 2.1.0). |![LeastProof](https://img.shields.io/github/stars/oriancy/leastproof?style=for-the-badge)|
 
 ## Network Intrusion Prevention
 Network Intrusion Prevention (NIP) is a security mechanism used to detect and prevent unauthorized access, attacks, or malicious activities on a computer network. It is designed to monitor network traffic in real-time, identify potential threats, and take proactive measures to mitigate them.
@@ -402,6 +404,7 @@ Tools leveraging AI, LLMs, or agentic workflows for security research, analysis,
 | :---------- | :---------- | :---------- | :----------: |
 | **KubeStellar Console** | [https://github.com/kubestellar/console](https://github.com/kubestellar/console) | Open source AI-powered multi-cluster Kubernetes dashboard with Falco, OPA/Gatekeeper, and Kyverno compliance dashboards for security observability across hybrid edge and cloud. CNCF Sandbox project. |![KubeStellar Console](https://img.shields.io/github/stars/kubestellar/console?style=for-the-badge) |
 | **Cynative** | [https://github.com/cynative/cynative](https://github.com/cynative/cynative) | Agentic security CLI that runs code in a built-in sandbox to research cloud, code and runtime. Read-only enforced by default | ![cynative](https://img.shields.io/github/stars/cynative/cynative?style=for-the-badge) |
+| **ComplyProof** | [https://github.com/oriancy/complyproof](https://github.com/oriancy/complyproof) | Local zero-upload CycloneDX 1.5 AI-BOM, EU AI Act, and DORA Art. 28 ICT register scanner with 84 AI detectors. |![ComplyProof](https://img.shields.io/github/stars/oriancy/complyproof?style=for-the-badge)|
 
 # Methodologies, whitepapers and architecture
 
