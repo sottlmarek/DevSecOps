@@ -402,6 +402,7 @@ Tools leveraging AI, LLMs, or agentic workflows for security research, analysis,
 | :---------- | :---------- | :---------- | :----------: |
 | **KubeStellar Console** | [https://github.com/kubestellar/console](https://github.com/kubestellar/console) | Open source AI-powered multi-cluster Kubernetes dashboard with Falco, OPA/Gatekeeper, and Kyverno compliance dashboards for security observability across hybrid edge and cloud. CNCF Sandbox project. |![KubeStellar Console](https://img.shields.io/github/stars/kubestellar/console?style=for-the-badge) |
 | **Cynative** | [https://github.com/cynative/cynative](https://github.com/cynative/cynative) | Agentic security CLI that runs code in a built-in sandbox to research cloud, code and runtime. Read-only enforced by default | ![cynative](https://img.shields.io/github/stars/cynative/cynative?style=for-the-badge) |
+| **Cactus** | [https://github.com/f-lucini/Cactus](https://github.com/f-lucini/Cactus) | Runs AI coding agents in an isolated IDE container with short-lived AWS credentials scoped down from the user's: read-only by default, widened only by just-in-time, least-privilege requests the user approves. Optional deletion, escalation and exfiltration guards, canaries, egress allowlist, spend budget and scoped git access; every prompt and tool call is journaled on the host and checked with CloudTrail for harmful or unrequested actions | ![Cactus](https://img.shields.io/github/stars/f-lucini/Cactus?style=for-the-badge) |
 
 # Methodologies, whitepapers and architecture
 
