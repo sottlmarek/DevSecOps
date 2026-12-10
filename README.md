@@ -190,6 +190,7 @@ OWASP curated list of SAST tools : https://owasp.org/www-community/Source_Code_A
 
 ## DAST
 
+* [FORED.ID Audit & x402 DevSecOps](https://fored.id/audit) - Free 10-second live TLS, security headers & SEO web scanner paired with 366 pay-per-call `x402` v2 (Base USDC) & Streamable HTTP MCP ([x402.fored.id](https://x402.fored.id/)) DevSecOps audit APIs.
 Dynamic application security testing (DAST) is a type of application testing (in most cases web) that checks your application from the outside by active communication and analysis of the responses based on injected inputs. DAST tools rely on inputs and outputs to operate. A DAST tool uses these to check for security problems while the software is actually running and is actively deployed on the server (or serverless function).
 
 | Name | URL | Description | Meta | 
