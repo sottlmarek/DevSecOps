@@ -123,6 +123,7 @@ Secrets management includes managing, versioning, encryption, discovery, rotatin
 | **Knox** | [https://github.com/pinterest/knox](https://github.com/pinterest/knox) | Knox is a service for storing and rotation of secrets, keys, and passwords used by other services |![Knox](https://img.shields.io/github/stars/Pinterest/Knox?style=for-the-badge)|
 | **Chef vault** | [https://github.com/chef/chef-vault](https://github.com/chef/chef-vault) |  allows you to encrypt a Chef Data Bag Item |![Chef vault](https://img.shields.io/github/stars/chef/chef-vault?style=for-the-badge)|
 | **Ansible vault** | [Ansible vault docs](https://docs.ansible.com/ansible/latest/cli/ansible-vault.html#ansible-vault) |  Encryption/decryption utility for Ansible data files |![Ansible vault](https://img.shields.io/github/stars/ansible-community/ansible-vault?style=for-the-badge)|
+| **NexusShield** | [https://github.com/itsolutions-global/it-solutions-suite](https://github.com/itsolutions-global/it-solutions-suite) | Local-first secret scanner with CycloneDX SBOM and OSS license audit; ships as CLI, GitHub Action and pre-commit hook |![NexusShield](https://img.shields.io/github/stars/itsolutions-global/it-solutions-suite?style=for-the-badge)|
 
 ## OSS and Dependency management
 
