@@ -203,6 +203,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **nikto** | [https://github.com/sullo/nikto](https://github.com/sullo/nikto) | Nikto web server scanner |![nikto](https://img.shields.io/github/stars/sullo/nikto?style=for-the-badge) | 
 | **skipfish** | [https://code.google.com/archive/p/skipfish/](https://code.google.com/archive/p/skipfish/) | Skipfish is an active web application security reconnaissance tool|![skipfish](https://img.shields.io/github/stars/spinkham/skipfish?style=for-the-badge) | 
 
+| **isitcooked** | [https://github.com/ukraine/isitcooked](https://github.com/ukraine/isitcooked) | Zero-dependency CLI and GitHub Action for passive pre-launch checks (headers, SPF/DMARC, /.env, /.git, source maps) |![isitcooked](https://img.shields.io/github/stars/ukraine/isitcooked?style=for-the-badge) |
 ## IAST
 
 | Name | URL | Description | Meta | 
