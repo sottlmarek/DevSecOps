@@ -105,6 +105,7 @@ Modern DevSecOps tools allow using Threat modeling as code or generation of thre
 | **detect-secrets** | [https://github.com/Yelp/detect-secrets](https://github.com/Yelp/detect-secrets) |  Detects secrets in your codebase |![DevSkim](https://img.shields.io/github/stars/Yelp/detect-secrets?style=for-the-badge)| 
 | **tflint** | [https://github.com/terraform-linters/tflint](https://github.com/terraform-linters/tflint) | A Pluggable Terraform Linter | ![tflint](https://img.shields.io/github/stars/terraform-linters/tflint?style=for-the-badge)|
 | **Steampipe Code Plugin** | [https://github.com/turbot/steampipe-plugin-code](https://github.com/turbot/steampipe-plugin-code) | Use SQL to detect secrets from source code and data sources. | [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe-plugin-code)](https://github.com/turbot/steampipe-plugin-code/stargazers) |
+| **commitwarden** | [https://github.com/rrezartprebreza/commitwarden](https://github.com/rrezartprebreza/commitwarden) | Zero-dependency secret scanner for staged changes, files and git history; runs as a pre-commit hook or GitHub Action and redacts every finding | ![commitwarden](https://img.shields.io/github/stars/rrezartprebreza/commitwarden?style=for-the-badge) |
 
 ## Secrets management 
 Secrets management includes managing, versioning, encryption, discovery, rotating, provisioning of passwords, certificates, configuration values and other types of secrets. 
