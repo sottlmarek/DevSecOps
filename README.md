@@ -163,7 +163,7 @@ Supply chain is often the target of attacks. Which libraries you use can have a 
 | **kritis** | [https://github.com/grafeas/kritis](https://github.com/grafeas/kritis) | Solution for securing your software supply chain for Kubernetes apps |![Kritis](https://img.shields.io/github/stars/grafeas/kritis?style=for-the-badge)|
 | **ratify** | [https://github.com/deislabs/ratify](https://github.com/deislabs/ratify) | Artifact Ratification Framework |![ratify](https://img.shields.io/github/stars/deislabs/ratify?style=for-the-badge)|
 | **chain-bench** | [https://github.com/aquasecurity/chain-bench](https://github.com/aquasecurity/chain-bench) | Supply Chain Audit Tool |![chain-bench](https://img.shields.io/github/stars/aquasecurity/chain-bench?style=for-the-badge)| 
-| **quorumproof-verify** | [https://github.com/Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) | Offline SHA-256 and optional Ed25519 release evidence bundle verifier CLI (MIT, Python 3.10+, zero required runtime dependencies) |![quorumproof-verify](https://img.shields.io/github/stars/Quorum-Proof/quorumproof-verify?style=for-the-badge)|
+| **quorumproof-verify** | [https://github.com/Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) | Offline SHA-256 release manifest and rounding parity verifier CLI (MIT, Python 3.10+ stdlib core; optional `cryptography` extra for Ed25519 signatures) |![quorumproof-verify](https://img.shields.io/github/stars/Quorum-Proof/quorumproof-verify?style=for-the-badge)|
 
 
 ## SAST
