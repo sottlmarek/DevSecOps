@@ -105,6 +105,7 @@ Modern DevSecOps tools allow using Threat modeling as code or generation of thre
 | **detect-secrets** | [https://github.com/Yelp/detect-secrets](https://github.com/Yelp/detect-secrets) |  Detects secrets in your codebase |![DevSkim](https://img.shields.io/github/stars/Yelp/detect-secrets?style=for-the-badge)| 
 | **tflint** | [https://github.com/terraform-linters/tflint](https://github.com/terraform-linters/tflint) | A Pluggable Terraform Linter | ![tflint](https://img.shields.io/github/stars/terraform-linters/tflint?style=for-the-badge)|
 | **Steampipe Code Plugin** | [https://github.com/turbot/steampipe-plugin-code](https://github.com/turbot/steampipe-plugin-code) | Use SQL to detect secrets from source code and data sources. | [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe-plugin-code)](https://github.com/turbot/steampipe-plugin-code/stargazers) |
+| **SchemaBrace Migration Gate** | [https://github.com/PastLiiight/schemabrace-migration-gate-action](https://github.com/PastLiiight/schemabrace-migration-gate-action) | 100% offline SQL migration & database security gate catching table-locking DDL, destructive drops, missing Postgres RLS, and permissive `USING (true)` policies with SARIF 2.1.0 output | ![SchemaBrace Migration Gate](https://img.shields.io/github/stars/PastLiiight/schemabrace-migration-gate-action?style=for-the-badge) |
 
 ## Secrets management 
 Secrets management includes managing, versioning, encryption, discovery, rotating, provisioning of passwords, certificates, configuration values and other types of secrets. 
@@ -150,6 +151,7 @@ Dependency security testing and analysis is very important part of discovering s
 | **Security Scorecards** | [https://securityscorecards.dev](https://securityscorecards.dev) | Checks for several security health metrics on open source libraries and provides a score (0-10) to be considered in the decision making of what libraries to use. |![scorecard](https://img.shields.io/github/stars/ossf/scorecard?style=for-the-badge)| 
 | **Syft** | [https://github.com/anchore/syft](https://github.com/anchore/syft) | CLI tool and library for generating an SBOM from container images (and filesystems). |![syft](https://img.shields.io/github/stars/anchore/syft?style=for-the-badge)| 
 | **OSS Review Toolkit** | [https://github.com/oss-review-toolkit/ort](https://github.com/oss-review-toolkit/ort) | A suite of tools to automate software compliance checks. |![ort](https://img.shields.io/github/stars/oss-review-toolkit/ort?style=for-the-badge)| 
+| **CISA KEV + GHSA + EPSS Watcher** | [https://github.com/PastLiiight/cisa-kev-ghsa-n8n-starter](https://github.com/PastLiiight/cisa-kev-ghsa-n8n-starter) | Zero-dependency Python 3 CLI cross-correlating CISA Known Exploited Vulnerabilities (KEV), GitHub Security Advisories (GHSA), and live FIRST.org EPSS scores with deterministic SHA-256 diffing | ![CISA KEV GHSA EPSS Watcher](https://img.shields.io/github/stars/PastLiiight/cisa-kev-ghsa-n8n-starter?style=for-the-badge) |
 
 ## Supply chain specific tools 
 
