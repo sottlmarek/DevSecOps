@@ -105,6 +105,7 @@ Modern DevSecOps tools allow using Threat modeling as code or generation of thre
 | **detect-secrets** | [https://github.com/Yelp/detect-secrets](https://github.com/Yelp/detect-secrets) |  Detects secrets in your codebase |![DevSkim](https://img.shields.io/github/stars/Yelp/detect-secrets?style=for-the-badge)| 
 | **tflint** | [https://github.com/terraform-linters/tflint](https://github.com/terraform-linters/tflint) | A Pluggable Terraform Linter | ![tflint](https://img.shields.io/github/stars/terraform-linters/tflint?style=for-the-badge)|
 | **Steampipe Code Plugin** | [https://github.com/turbot/steampipe-plugin-code](https://github.com/turbot/steampipe-plugin-code) | Use SQL to detect secrets from source code and data sources. | [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe-plugin-code)](https://github.com/turbot/steampipe-plugin-code/stargazers) |
+| **mcp-security-token-auditor** | [https://github.com/xiaomo945/mcp-security-token-auditor](https://github.com/xiaomo945/mcp-security-token-auditor) | Zero-dependency MIT MCP server auditing MCP configs for least-privilege mounts, leaked credentials (masked digests), and prompt cache waste | ![mcp-security-token-auditor](https://img.shields.io/github/stars/xiaomo945/mcp-security-token-auditor?style=for-the-badge) |
 
 ## Secrets management 
 Secrets management includes managing, versioning, encryption, discovery, rotating, provisioning of passwords, certificates, configuration values and other types of secrets. 
@@ -150,6 +151,8 @@ Dependency security testing and analysis is very important part of discovering s
 | **Security Scorecards** | [https://securityscorecards.dev](https://securityscorecards.dev) | Checks for several security health metrics on open source libraries and provides a score (0-10) to be considered in the decision making of what libraries to use. |![scorecard](https://img.shields.io/github/stars/ossf/scorecard?style=for-the-badge)| 
 | **Syft** | [https://github.com/anchore/syft](https://github.com/anchore/syft) | CLI tool and library for generating an SBOM from container images (and filesystems). |![syft](https://img.shields.io/github/stars/anchore/syft?style=for-the-badge)| 
 | **OSS Review Toolkit** | [https://github.com/oss-review-toolkit/ort](https://github.com/oss-review-toolkit/ort) | A suite of tools to automate software compliance checks. |![ort](https://img.shields.io/github/stars/oss-review-toolkit/ort?style=for-the-badge)| 
+| **ai-slopsquat-osv-license-guard-mcp** | [https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | MIT MCP server screening AI-suggested npm/PyPI dependencies for slopsquatting, OSV.dev CVEs, and GPL/AGPL copyleft risk | ![ai-slopsquat-osv-license-guard-mcp](https://img.shields.io/github/stars/xiaomo945/ai-slopsquat-osv-license-guard-mcp?style=for-the-badge) |
+| **eu-cra-sbom-enisa-mcp** | [https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp](https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp) | MIT MCP server auditing CycloneDX/SPDX SBOM gaps and Article 14 ENISA 24h/72h/14d deadlines for EU Cyber Resilience Act (Regulation 2024/2847) | ![eu-cra-sbom-enisa-mcp](https://img.shields.io/github/stars/xiaomo945/eu-cra-sbom-enisa-mcp?style=for-the-badge) |
 
 ## Supply chain specific tools 
 
@@ -218,6 +221,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **SecureCodeBox** | [https://github.com/secureCodeBox/secureCodeBox](https://github.com/secureCodeBox/secureCodeBox) | Toolchain for continuous scanning of applications and infrastructure |![SCB](https://img.shields.io/github/stars/secureCodeBox/secureCodeBox?style=for-the-badge) | 
 | **OpenSCAP** | [https://github.com/OpenSCAP/openscap](https://github.com/OpenSCAP/openscap) | Open Source Security Compliance Solution |![oscap](https://img.shields.io/github/stars/OpenSCAP/openscap?style=for-the-badge) | 
 | **ThreatMapper** | [https://github.com/deepfence/ThreatMapper](https://github.com/deepfence/ThreatMapper) | ThreatMapper hunts for vulnerabilities in your production platforms, and ranks these vulnerabilities based on their risk-of-exploit. |![kube-hunter](https://img.shields.io/github/stars/deepfence/ThreatMapper?style=for-the-badge) | 
+| **actions-cicd-security-cost-mcp** | [https://github.com/xiaomo945/actions-cicd-security-cost-mcp](https://github.com/xiaomo945/actions-cicd-security-cost-mcp) | MIT MCP server parsing GitHub Actions workflows locally for unpinned mutable Action tags, pull_request_target script injections, and write-all permissions | ![actions-cicd-security-cost-mcp](https://img.shields.io/github/stars/xiaomo945/actions-cicd-security-cost-mcp?style=for-the-badge) |
 
 ## Kubernetes 
 
