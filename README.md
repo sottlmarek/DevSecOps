@@ -432,7 +432,7 @@ AWS blog:
 * https://aws.amazon.com/blogs/devops/building-an-end-to-end-kubernetes-based-devsecops-software-factory-on-aws/ 
 
 Microsoft whitepapers: 
-* https://azure.microsoft.com/mediahandler/files/resourcefiles/6-tips-to-integrate-security-into-your-devops-practices/DevSecOps_Report_Tips_D6_fm.pdf 
+* https://www.sogeti.nl/services/cyber-security/wp-content/uploads/sites/4/2024/10/6tips_to_integrate_security_into_DevOps.pdf 
 * https://docs.microsoft.com/en-us/azure/architecture/solution-ideas/articles/devsecops-in-azure 
 * https://docs.microsoft.com/en-us/azure/architecture/solution-ideas/articles/devsecops-in-github 
 
