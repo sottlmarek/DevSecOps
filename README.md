@@ -105,6 +105,7 @@ Modern DevSecOps tools allow using Threat modeling as code or generation of thre
 | **detect-secrets** | [https://github.com/Yelp/detect-secrets](https://github.com/Yelp/detect-secrets) |  Detects secrets in your codebase |![DevSkim](https://img.shields.io/github/stars/Yelp/detect-secrets?style=for-the-badge)| 
 | **tflint** | [https://github.com/terraform-linters/tflint](https://github.com/terraform-linters/tflint) | A Pluggable Terraform Linter | ![tflint](https://img.shields.io/github/stars/terraform-linters/tflint?style=for-the-badge)|
 | **Steampipe Code Plugin** | [https://github.com/turbot/steampipe-plugin-code](https://github.com/turbot/steampipe-plugin-code) | Use SQL to detect secrets from source code and data sources. | [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe-plugin-code)](https://github.com/turbot/steampipe-plugin-code/stargazers) |
+| **MCPCheck** | [https://github.com/mayleaf/mcpcheck](https://github.com/mayleaf/mcpcheck) | Zero-dependency CLI, GitHub Action & MCP server that audits `mcp.json` configs for hardcoded secrets, unpinned `npx` commands, risky scopes, and context-token bloat | ![GitHub stars](https://img.shields.io/github/stars/mayleaf/mcpcheck.svg) |
 
 ## Secrets management 
 Secrets management includes managing, versioning, encryption, discovery, rotating, provisioning of passwords, certificates, configuration values and other types of secrets. 
@@ -204,6 +205,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **oss-fuzz** | [https://github.com/google/oss-fuzz ](https://github.com/google/oss-fuzz ) | OSS-Fuzz: Continuous Fuzzing for Open Source Software |![osss-fuzz](https://img.shields.io/github/stars/google/oss-fuzz?style=for-the-badge) | 
 | **nikto** | [https://github.com/sullo/nikto](https://github.com/sullo/nikto) | Nikto web server scanner |![nikto](https://img.shields.io/github/stars/sullo/nikto?style=for-the-badge) | 
 | **skipfish** | [https://code.google.com/archive/p/skipfish/](https://code.google.com/archive/p/skipfish/) | Skipfish is an active web application security reconnaissance tool|![skipfish](https://img.shields.io/github/stars/spinkham/skipfish?style=for-the-badge) | 
+| **SecHeader** | [https://github.com/mayleaf/secheader](https://github.com/mayleaf/secheader) | Zero-dependency HTTP security-header, CSP, HSTS, and cookie-flag scanner CLI & MCP server with Nginx/Vercel/Cloudflare hardening configs | ![GitHub stars](https://img.shields.io/github/stars/mayleaf/secheader.svg) |
 
 ## IAST
 
