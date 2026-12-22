@@ -405,6 +405,7 @@ Tools leveraging AI, LLMs, or agentic workflows for security research, analysis,
 | :---------- | :---------- | :---------- | :----------: |
 | **KubeStellar Console** | [https://github.com/kubestellar/console](https://github.com/kubestellar/console) | Open source AI-powered multi-cluster Kubernetes dashboard with Falco, OPA/Gatekeeper, and Kyverno compliance dashboards for security observability across hybrid edge and cloud. CNCF Sandbox project. |![KubeStellar Console](https://img.shields.io/github/stars/kubestellar/console?style=for-the-badge) |
 | **Cynative** | [https://github.com/cynative/cynative](https://github.com/cynative/cynative) | Agentic security CLI that runs code in a built-in sandbox to research cloud, code and runtime. Read-only enforced by default | ![cynative](https://img.shields.io/github/stars/cynative/cynative?style=for-the-badge) |
+| **agents-md-appsec-starter** | [https://github.com/cve-fix-playbook/agents-md-appsec-starter](https://github.com/cve-fix-playbook/agents-md-appsec-starter) | MIT starter with AGENTS.md guardrails that keep AI coding agents from guessing fixed versions or forcing major upgrades, plus an OSV-Scanner GitHub Actions workflow that fails pull requests adding new known vulnerabilities. |![agents-md-appsec-starter](https://img.shields.io/github/stars/cve-fix-playbook/agents-md-appsec-starter?style=for-the-badge) |
 
 # Methodologies, whitepapers and architecture
 
