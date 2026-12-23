@@ -124,6 +124,7 @@ Secrets management includes managing, versioning, encryption, discovery, rotatin
 | **Chef vault** | [https://github.com/chef/chef-vault](https://github.com/chef/chef-vault) |  allows you to encrypt a Chef Data Bag Item |![Chef vault](https://img.shields.io/github/stars/chef/chef-vault?style=for-the-badge)|
 | **Ansible vault** | [Ansible vault docs](https://docs.ansible.com/ansible/latest/cli/ansible-vault.html#ansible-vault) |  Encryption/decryption utility for Ansible data files |![Ansible vault](https://img.shields.io/github/stars/ansible-community/ansible-vault?style=for-the-badge)|
 | **Envilder** | [https://github.com/macalbert/envilder](https://github.com/macalbert/envilder) | Stops secrets drifting across .env files, CI settings and app config: one versioned map file (names only), resolved from AWS SSM Parameter Store or Azure Key Vault in local dev, CI and runtime |![Envilder](https://img.shields.io/github/stars/macalbert/envilder?style=for-the-badge)|
+| **agentleak** | [https://github.com/Mayanknishad9/agentleak](https://github.com/Mayanknishad9/agentleak) | Finds API keys and passwords that AI coding agents (Claude Code, Codex, Cursor, Copilot CLI and others) saved in their local session logs, and redacts them |![agentleak](https://img.shields.io/github/stars/Mayanknishad9/agentleak?style=for-the-badge)|
 
 ## OSS and Dependency management
 
