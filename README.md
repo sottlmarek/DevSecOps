@@ -150,6 +150,7 @@ Dependency security testing and analysis is very important part of discovering s
 | **Security Scorecards** | [https://securityscorecards.dev](https://securityscorecards.dev) | Checks for several security health metrics on open source libraries and provides a score (0-10) to be considered in the decision making of what libraries to use. |![scorecard](https://img.shields.io/github/stars/ossf/scorecard?style=for-the-badge)| 
 | **Syft** | [https://github.com/anchore/syft](https://github.com/anchore/syft) | CLI tool and library for generating an SBOM from container images (and filesystems). |![syft](https://img.shields.io/github/stars/anchore/syft?style=for-the-badge)| 
 | **OSS Review Toolkit** | [https://github.com/oss-review-toolkit/ort](https://github.com/oss-review-toolkit/ort) | A suite of tools to automate software compliance checks. |![ort](https://img.shields.io/github/stars/oss-review-toolkit/ort?style=for-the-badge)| 
+| **Known Exploited Check** | [https://github.com/traqx-factory/known-exploited-check](https://github.com/traqx-factory/known-exploited-check) | GitHub Action that fails a build only when Trivy, Grype, OSV-Scanner or SARIF results include a flaw on CISA's known exploited list |![Known Exploited Check](https://img.shields.io/github/stars/traqx-factory/known-exploited-check?style=for-the-badge) |
 
 ## Supply chain specific tools 
 
