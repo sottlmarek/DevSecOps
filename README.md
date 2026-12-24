@@ -265,6 +265,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **watchtower** | [https://github.com/openserbia/watchtower](https://github.com/openserbia/watchtower) | Updates the running version of your containerized app (maintained fork; upstream containrrr archived) |![watchtower](https://img.shields.io/github/stars/openserbia/watchtower?style=for-the-badge) |
 | **Grype** | [https://github.com/anchore/grype](https://github.com/anchore/grype) | Vulnerability scanner for container images (and also filesystems). |![Grype](https://img.shields.io/github/stars/anchore/grype?style=for-the-badge) |
 | **Copacetic** | [https://github.com/project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) | CLI tool for directly patching container images |![Copacetic](https://img.shields.io/github/stars/project-copacetic/copacetic?style=for-the-badge) | 
+| **Sockguard** | [https://github.com/CodesWhat/sockguard](https://github.com/CodesWhat/sockguard) | Default-deny Docker socket proxy with request body inspection and audit logs |![Sockguard](https://img.shields.io/github/stars/CodesWhat/sockguard?style=for-the-badge) |
 
 ## Multi-Cloud 
 
