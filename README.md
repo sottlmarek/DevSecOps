@@ -163,6 +163,7 @@ Supply chain is often the target of attacks. Which libraries you use can have a 
 | **kritis** | [https://github.com/grafeas/kritis](https://github.com/grafeas/kritis) | Solution for securing your software supply chain for Kubernetes apps |![Kritis](https://img.shields.io/github/stars/grafeas/kritis?style=for-the-badge)|
 | **ratify** | [https://github.com/deislabs/ratify](https://github.com/deislabs/ratify) | Artifact Ratification Framework |![ratify](https://img.shields.io/github/stars/deislabs/ratify?style=for-the-badge)|
 | **chain-bench** | [https://github.com/aquasecurity/chain-bench](https://github.com/aquasecurity/chain-bench) | Supply Chain Audit Tool |![chain-bench](https://img.shields.io/github/stars/aquasecurity/chain-bench?style=for-the-badge)| 
+| **paste-quantum** | [https://github.com/xmpuspus/paste-quantum](https://github.com/xmpuspus/paste-quantum) | Post-quantum signature check that you paste into an install script |![paste-quantum](https://img.shields.io/github/stars/xmpuspus/paste-quantum?style=for-the-badge) |
 
 
 ## SAST
@@ -265,6 +266,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **watchtower** | [https://github.com/openserbia/watchtower](https://github.com/openserbia/watchtower) | Updates the running version of your containerized app (maintained fork; upstream containrrr archived) |![watchtower](https://img.shields.io/github/stars/openserbia/watchtower?style=for-the-badge) |
 | **Grype** | [https://github.com/anchore/grype](https://github.com/anchore/grype) | Vulnerability scanner for container images (and also filesystems). |![Grype](https://img.shields.io/github/stars/anchore/grype?style=for-the-badge) |
 | **Copacetic** | [https://github.com/project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) | CLI tool for directly patching container images |![Copacetic](https://img.shields.io/github/stars/project-copacetic/copacetic?style=for-the-badge) | 
+| **peek-quantum** | [https://github.com/xmpuspus/peek-quantum](https://github.com/xmpuspus/peek-quantum) | Checks post-quantum key exchange in TLS and SSH, for container images, servers and commands |![peek-quantum](https://img.shields.io/github/stars/xmpuspus/peek-quantum?style=for-the-badge) |
 
 ## Multi-Cloud 
 
