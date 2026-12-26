@@ -124,6 +124,7 @@ Secrets management includes managing, versioning, encryption, discovery, rotatin
 | **Chef vault** | [https://github.com/chef/chef-vault](https://github.com/chef/chef-vault) |  allows you to encrypt a Chef Data Bag Item |![Chef vault](https://img.shields.io/github/stars/chef/chef-vault?style=for-the-badge)|
 | **Ansible vault** | [Ansible vault docs](https://docs.ansible.com/ansible/latest/cli/ansible-vault.html#ansible-vault) |  Encryption/decryption utility for Ansible data files |![Ansible vault](https://img.shields.io/github/stars/ansible-community/ansible-vault?style=for-the-badge)|
 | **Envilder** | [https://github.com/macalbert/envilder](https://github.com/macalbert/envilder) | Stops secrets drifting across .env files, CI settings and app config: one versioned map file (names only), resolved from AWS SSM Parameter Store or Azure Key Vault in local dev, CI and runtime |![Envilder](https://img.shields.io/github/stars/macalbert/envilder?style=for-the-badge)|
+| **LogSpecter** | [https://github.com/Jeffy123-zhu/logspecter](https://github.com/Jeffy123-zhu/logspecter) | Schema-aware, flat-memory (~35 MiB RSS) secret scanner, SpecterQL query engine, and blast-radius analyzer for multi-gigabyte cloud logs (AWS CloudTrail, GCP, K8s Audit, Azure; Apache-2.0, SARIF 2.1.0, BlackArch). |![LogSpecter](https://img.shields.io/github/stars/Jeffy123-zhu/logspecter?style=for-the-badge)|
 
 ## OSS and Dependency management
 
