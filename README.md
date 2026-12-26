@@ -163,6 +163,7 @@ Supply chain is often the target of attacks. Which libraries you use can have a 
 | **kritis** | [https://github.com/grafeas/kritis](https://github.com/grafeas/kritis) | Solution for securing your software supply chain for Kubernetes apps |![Kritis](https://img.shields.io/github/stars/grafeas/kritis?style=for-the-badge)|
 | **ratify** | [https://github.com/deislabs/ratify](https://github.com/deislabs/ratify) | Artifact Ratification Framework |![ratify](https://img.shields.io/github/stars/deislabs/ratify?style=for-the-badge)|
 | **chain-bench** | [https://github.com/aquasecurity/chain-bench](https://github.com/aquasecurity/chain-bench) | Supply Chain Audit Tool |![chain-bench](https://img.shields.io/github/stars/aquasecurity/chain-bench?style=for-the-badge)| 
+| **qsg-verify** | [https://github.com/quorumsealgroup/qsg-verify](https://github.com/quorumsealgroup/qsg-verify) | Zero-dependency offline SHA-256 verifier for files and CHECKSUMS.txt / SHA256SUMS.txt lists |![qsg-verify](https://img.shields.io/github/stars/quorumsealgroup/qsg-verify?style=for-the-badge)|
 
 
 ## SAST
