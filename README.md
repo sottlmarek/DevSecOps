@@ -185,6 +185,7 @@ Static code review tools working with source code and looking for known patterns
 | **mobsfscan** | [https://github.com/MobSF/mobsfscan](https://github.com/MobSF/mobsfscan) | Detect security issues in Android and iOS source code (Java/Kotlin and Objective C/Swift)|![Safety](https://img.shields.io/github/stars/MobSF/mobsfscan?style=for-the-badge) |
 | **qScan** | [https://github.com/quantakrypto/pqc-tools](https://github.com/quantakrypto/pqc-tools) | SAST scanner that finds quantum-vulnerable classical crypto (RSA/ECDSA/ECDH/DH) across 14 languages; emits CBOM/SBOM/SARIF/OpenVEX |![qScan](https://img.shields.io/github/stars/quantakrypto/pqc-tools?style=for-the-badge) |
 | **Nyx** | [https://github.com/getnyx/nyx](https://github.com/getnyx/nyx) | Local-first SAST with cross-file taint analysis, authorization and resource checks, entry-point mapping, sandboxed verification, browser triage, and SARIF output. | ![Nyx](https://img.shields.io/github/stars/getnyx/nyx?style=for-the-badge) |
+| **Commit Guardian** | [https://github.com/madiyarmoldakhmet-ai/cybersecyritybot](https://github.com/madiyarmoldakhmet-ai/cybersecyritybot) | Local-first MIT AppSec platform (14 deterministic SAST, taint, secret, CVE & git-history scanners + Proof-Carrying Self-Heal, MCP server, Web & Desktop apps) |
 
 **Note:** Semgrep is free CLI tool, however some rulesets (https://semgrep.dev/r) are having various licences, some can be free to use and can be commercial.  
 
