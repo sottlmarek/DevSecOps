@@ -163,6 +163,7 @@ Supply chain is often the target of attacks. Which libraries you use can have a 
 | **kritis** | [https://github.com/grafeas/kritis](https://github.com/grafeas/kritis) | Solution for securing your software supply chain for Kubernetes apps |![Kritis](https://img.shields.io/github/stars/grafeas/kritis?style=for-the-badge)|
 | **ratify** | [https://github.com/deislabs/ratify](https://github.com/deislabs/ratify) | Artifact Ratification Framework |![ratify](https://img.shields.io/github/stars/deislabs/ratify?style=for-the-badge)|
 | **chain-bench** | [https://github.com/aquasecurity/chain-bench](https://github.com/aquasecurity/chain-bench) | Supply Chain Audit Tool |![chain-bench](https://img.shields.io/github/stars/aquasecurity/chain-bench?style=for-the-badge)| 
+| **CRAGuard** | [https://github.com/NGrey9/craguard](https://github.com/NGrey9/craguard) | Zero-dependency Rust CLI, GitHub Action, and self-hosted monitoring hub for EU Cyber Resilience Act (CRA) Article 14 compliance, generating CycloneDX 1.6 SBOMs, OpenVEX v0.2.0 statements, and OSV/CISA KEV SLA tracking | ![CRAGuard](https://img.shields.io/github/stars/NGrey9/craguard?style=for-the-badge) |
 
 
 ## SAST
@@ -247,6 +248,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **Kubernetes Compliance** | [https://github.com/turbot/steampipe-mod-kubernetes-compliance](https://github.com/turbot/steampipe-mod-kubernetes-compliance) | Check compliance of Kubernetes configurations to security best practices. | [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe-mod-kubernetes-compliance)](https://github.com/turbot/steampipe-mod-kubernetes-compliance/stargazers) |
 | **trivy-operator** | [https://github.com/aquasecurity/trivy-operator](https://github.com/aquasecurity/trivy-operator) | Kubernetes-native security toolkit. | [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy-operator)](https://github.com/aquasecurity/trivy-operator/stargazers) | 
 | **nullsec-k8sscan** | [https://github.com/bad-antics/nullsec-k8sscan](https://github.com/bad-antics/nullsec-k8sscan) | Kubernetes security scanner for RBAC, network policies, pod security, and secrets management |![nullsec-k8sscan](https://img.shields.io/github/stars/bad-antics/nullsec-k8sscan?style=for-the-badge) |
+| **CertCliff 2027** | [https://github.com/NGrey9/certcliff-2027](https://github.com/NGrey9/certcliff-2027) | Zero-dependency CLI, GitHub Action, and MCP server that audits Kubernetes `cert-manager.io/v1` manifests and X.509 PEM chains against CA/B Forum SC-081v3 100-day TLS limits and Chrome 164+ ECDSA P-256 CA distrust, exporting SARIF 2.1.0 and remediation YAML | ![CertCliff 2027](https://img.shields.io/github/stars/NGrey9/certcliff-2027?style=for-the-badge) |
 
 
 ## Containers 
