@@ -218,6 +218,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **SecureCodeBox** | [https://github.com/secureCodeBox/secureCodeBox](https://github.com/secureCodeBox/secureCodeBox) | Toolchain for continuous scanning of applications and infrastructure |![SCB](https://img.shields.io/github/stars/secureCodeBox/secureCodeBox?style=for-the-badge) | 
 | **OpenSCAP** | [https://github.com/OpenSCAP/openscap](https://github.com/OpenSCAP/openscap) | Open Source Security Compliance Solution |![oscap](https://img.shields.io/github/stars/OpenSCAP/openscap?style=for-the-badge) | 
 | **ThreatMapper** | [https://github.com/deepfence/ThreatMapper](https://github.com/deepfence/ThreatMapper) | ThreatMapper hunts for vulnerabilities in your production platforms, and ranks these vulnerabilities based on their risk-of-exploit. |![kube-hunter](https://img.shields.io/github/stars/deepfence/ThreatMapper?style=for-the-badge) | 
+| **zero-egress-compliance-gate** | [https://github.com/Liebreich-Software/zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) | MIT GitHub Action (offline in default local mode) for PR secret/security invariant checks and EU DORA/NIS2/AI-Act compliance gating with SARIF 2.1.0 output and Ed25519 receipts | ![zero-egress-compliance-gate](https://img.shields.io/github/stars/Liebreich-Software/zero-egress-compliance-gate?style=for-the-badge) |
 
 ## Kubernetes 
 
