@@ -405,6 +405,7 @@ Tools leveraging AI, LLMs, or agentic workflows for security research, analysis,
 | :---------- | :---------- | :---------- | :----------: |
 | **KubeStellar Console** | [https://github.com/kubestellar/console](https://github.com/kubestellar/console) | Open source AI-powered multi-cluster Kubernetes dashboard with Falco, OPA/Gatekeeper, and Kyverno compliance dashboards for security observability across hybrid edge and cloud. CNCF Sandbox project. |![KubeStellar Console](https://img.shields.io/github/stars/kubestellar/console?style=for-the-badge) |
 | **Cynative** | [https://github.com/cynative/cynative](https://github.com/cynative/cynative) | Agentic security CLI that runs code in a built-in sandbox to research cloud, code and runtime. Read-only enforced by default | ![cynative](https://img.shields.io/github/stars/cynative/cynative?style=for-the-badge) |
+| **mcp-audit-check** | [https://github.com/hackerbane-audits/mcp-audit-check](https://github.com/hackerbane-audits/mcp-audit-check) | Zero-dependency static security scanner for Python and TypeScript MCP servers and AI agent tools (OWASP Agentic ASI01–ASI04, SARIF 2.1.0, GitHub Action). MIT licensed. | ![mcp-audit-check](https://img.shields.io/github/stars/hackerbane-audits/mcp-audit-check?style=for-the-badge) |
 
 # Methodologies, whitepapers and architecture
 
