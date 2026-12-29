@@ -405,6 +405,7 @@ Tools leveraging AI, LLMs, or agentic workflows for security research, analysis,
 | :---------- | :---------- | :---------- | :----------: |
 | **KubeStellar Console** | [https://github.com/kubestellar/console](https://github.com/kubestellar/console) | Open source AI-powered multi-cluster Kubernetes dashboard with Falco, OPA/Gatekeeper, and Kyverno compliance dashboards for security observability across hybrid edge and cloud. CNCF Sandbox project. |![KubeStellar Console](https://img.shields.io/github/stars/kubestellar/console?style=for-the-badge) |
 | **Cynative** | [https://github.com/cynative/cynative](https://github.com/cynative/cynative) | Agentic security CLI that runs code in a built-in sandbox to research cloud, code and runtime. Read-only enforced by default | ![cynative](https://img.shields.io/github/stars/cynative/cynative?style=for-the-badge) |
+| **JEV Perspective & Video Safety Gate MCP** | [https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) | MIT-licensed MCP safety & observability gate (v1.0.0) for Google Perspective API migration, featuring client-side GDPR-PII redaction cache, W3C OpenTelemetry OTLP/SIEM (Datadog/Splunk/CloudWatch) exporter, and 100/100 HOL Plugin Scanner score. | ![JEV Perspective & Video Safety Gate MCP](https://img.shields.io/github/stars/ldc861117/jev-perspective-video-safety-gate-mcp?style=for-the-badge) |
 
 # Methodologies, whitepapers and architecture
 
