@@ -218,6 +218,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **SecureCodeBox** | [https://github.com/secureCodeBox/secureCodeBox](https://github.com/secureCodeBox/secureCodeBox) | Toolchain for continuous scanning of applications and infrastructure |![SCB](https://img.shields.io/github/stars/secureCodeBox/secureCodeBox?style=for-the-badge) | 
 | **OpenSCAP** | [https://github.com/OpenSCAP/openscap](https://github.com/OpenSCAP/openscap) | Open Source Security Compliance Solution |![oscap](https://img.shields.io/github/stars/OpenSCAP/openscap?style=for-the-badge) | 
 | **ThreatMapper** | [https://github.com/deepfence/ThreatMapper](https://github.com/deepfence/ThreatMapper) | ThreatMapper hunts for vulnerabilities in your production platforms, and ranks these vulnerabilities based on their risk-of-exploit. |![kube-hunter](https://img.shields.io/github/stars/deepfence/ThreatMapper?style=for-the-badge) | 
+| **PCI643 Guard** | [https://github.com/everlasting-data-labs/pci643-guard](https://github.com/everlasting-data-labs/pci643-guard) | Zero-dependency Node.js/Python CLI and GitHub Action for PCI-DSS v4.0.1 Req 6.4.3 & 11.6.1 payment-page script inventory (SHA-384/SHA-256, SRI) and HTTP security header tamper detection. | ![PCI643 Guard](https://img.shields.io/github/stars/everlasting-data-labs/pci643-guard?style=for-the-badge) |
 
 ## Kubernetes 
 
