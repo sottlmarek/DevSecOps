@@ -218,6 +218,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **SecureCodeBox** | [https://github.com/secureCodeBox/secureCodeBox](https://github.com/secureCodeBox/secureCodeBox) | Toolchain for continuous scanning of applications and infrastructure |![SCB](https://img.shields.io/github/stars/secureCodeBox/secureCodeBox?style=for-the-badge) | 
 | **OpenSCAP** | [https://github.com/OpenSCAP/openscap](https://github.com/OpenSCAP/openscap) | Open Source Security Compliance Solution |![oscap](https://img.shields.io/github/stars/OpenSCAP/openscap?style=for-the-badge) | 
 | **ThreatMapper** | [https://github.com/deepfence/ThreatMapper](https://github.com/deepfence/ThreatMapper) | ThreatMapper hunts for vulnerabilities in your production platforms, and ranks these vulnerabilities based on their risk-of-exploit. |![kube-hunter](https://img.shields.io/github/stars/deepfence/ThreatMapper?style=for-the-badge) | 
+| **sumlator-security-audit** | [https://github.com/tqpqpqp/sumlator-security-audit](https://github.com/tqpqpqp/sumlator-security-audit) | Zero-dependency MIT GitHub Action (`@v1` / `v1.1.0`) that grades HTTP security headers (`A+` to `F`), TLS posture, SPF, DMARC, and `/llms.txt` readiness in CI/CD pipelines via the free public Sumlator API. | ![sumlator-security-audit](https://img.shields.io/github/stars/tqpqpqp/sumlator-security-audit?style=for-the-badge) |
 
 ## Kubernetes 
 
