@@ -218,6 +218,7 @@ Dynamic application security testing (DAST) is a type of application testing (in
 | **SecureCodeBox** | [https://github.com/secureCodeBox/secureCodeBox](https://github.com/secureCodeBox/secureCodeBox) | Toolchain for continuous scanning of applications and infrastructure |![SCB](https://img.shields.io/github/stars/secureCodeBox/secureCodeBox?style=for-the-badge) | 
 | **OpenSCAP** | [https://github.com/OpenSCAP/openscap](https://github.com/OpenSCAP/openscap) | Open Source Security Compliance Solution |![oscap](https://img.shields.io/github/stars/OpenSCAP/openscap?style=for-the-badge) | 
 | **ThreatMapper** | [https://github.com/deepfence/ThreatMapper](https://github.com/deepfence/ThreatMapper) | ThreatMapper hunts for vulnerabilities in your production platforms, and ranks these vulnerabilities based on their risk-of-exploit. |![kube-hunter](https://img.shields.io/github/stars/deepfence/ThreatMapper?style=for-the-badge) | 
+| **VeriPwn MCP** | [https://github.com/veripwn/veripwn-mcp](https://github.com/veripwn/veripwn-mcp) | MCP server for authorized vulnerability-proof verification through isolated sandboxes or client-side zkTLS workflows. |![VeriPwn MCP](https://img.shields.io/github/stars/veripwn/veripwn-mcp?style=for-the-badge) |
 
 ## Kubernetes 
 
